@@ -40,6 +40,10 @@ For assistants that connect to MCP servers (Claude, ChatGPT, Cursor, Codex):
 
 In Claude Code: `claude mcp add --transport http nymwell https://nymwell.com/mcp`. Setup for each assistant: https://nymwell.com/en/docs/mcp/
 
+The read-only server is listed on Glama:
+
+[![Nymwell MCP connector](https://glama.ai/mcp/connectors/com.nymwell/lookup/badges/score.svg)](https://glama.ai/mcp/connectors/com.nymwell/lookup)
+
 ## How payment stays safe
 
 The CLI returns a hosted checkout link. The person reviews the exact domain and price, then pays in the browser; the CLI never sees a card number. Transfer authorization codes also stay out of the terminal and are entered only on Nymwell's signed-in transfer page.
